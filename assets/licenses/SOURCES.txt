@@ -1,0 +1,16 @@
+Android runtime component sources
+
+Block Harbor's native launcher is built from native-source/java-launcher.c.
+The app fetches the Android OpenJDK runtime archives directly from:
+https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases
+The upstream source, build instructions, Android patches and notices:
+https://github.com/AngelAuraMC/angelauramc-openjdk-build
+
+Android NDK r28c libc++_shared libraries:
+https://developer.android.com/ndk/downloads
+
+XZ for Java 1.10:
+https://tukaani.org/xz/java.html
+
+JNA's matching Android native library is downloaded from Maven Central:
+https://github.com/java-native-access/jna
