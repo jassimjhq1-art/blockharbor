@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Block Harbor</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://piston-meta.mojang.com https://api.modrinth.com; base-uri 'none'; form-action 'none'">
+<style>
+:root{color-scheme:dark;--bg:#111815;--panel:#19231e;--edge:#2c3b32;--ink:#f0f6ed;--muted:#a6b9ab;--lime:#c9f07f}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px Tahoma,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.45}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--lime);outline-offset:3px}header{border-bottom:1px solid var(--edge);background:#141d18}nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;gap:12px}.brand{display:flex;align-items:center;gap:10px;font:bold 20px monospace;letter-spacing:-.5px}.logo{display:grid;place-items:center;background:var(--lime);color:#182519;width:34px;height:34px;border-radius:8px;box-shadow:inset 0 -3px #94b857;font-size:23px}main{max-width:1120px;margin:auto;padding:24px}.hero{position:relative;overflow:hidden;isolation:isolate;min-height:235px;background:#243c2c;border:1px solid #3b5540;border-radius:19px;display:flex;align-items:center}.hero canvas{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;image-rendering:pixelated;z-index:-2}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,#101f19fa 5%,#14271bd9 34%,#172c1d12 82%)}.intro{padding:30px 35px}.eyebrow{font-size:12px;color:var(--lime);font-weight:bold}.intro h1{font-size:clamp(29px,5vw,49px);margin:12px 0}.intro p{margin:0;color:#d0decf;line-height:1.8}.layout{display:grid;grid-template-columns:1fr 285px;gap:17px;margin-top:19px}.card{background:var(--panel);border:1px solid var(--edge);border-radius:16px;padding:20px;min-width:0}.steps{display:flex;gap:6px;border-bottom:1px solid var(--edge);padding-bottom:14px;margin-bottom:19px}.steps button{flex:1;min-width:0;border:0;border-radius:8px;padding:9px 3px;background:transparent;color:var(--muted);font-size:12px}.steps button.active{background:#344a2d;color:var(--lime);font-weight:bold}.screen{animation:enter .23s ease both;min-height:235px}@keyframes enter{from{opacity:.4;transform:translateY(7px)}to{opacity:1;transform:none}}h2{margin:0 0 8px;font-size:22px}p{line-height:1.65}.muted{color:var(--muted);font-size:13px}.choices,.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice,.secondary,.primary{border:1px solid var(--edge);border-radius:9px;color:var(--ink);background:#202e25;transition:background .16s,transform .16s,border-color .16s}.choice:hover,.secondary:hover{background:#2c3e30}.choice[aria-pressed=true]{border-color:#afd86b;background:#263a28}.choice{text-align:right;padding:13px;display:flex;gap:10px;align-items:center;min-width:0}.choice small{display:block;color:var(--muted);margin-top:4px}.gem{width:29px;height:29px;flex:none;background:#9dbf63;box-shadow:inset 0 -8px #668940,inset 5px 0 #c0dc86;transform:rotate(-10deg);border-radius:4px}.stone{background:#9faba6;box-shadow:inset 0 -8px #5c6864,inset 5px 0 #cad2ce}.field{display:grid;gap:7px;margin-top:15px;font-size:13px}input:not([type=range]),select{width:100%;min-width:0;padding:10px;color:var(--ink);background:#111b15;border:1px solid #3b4d40;border-radius:7px}input[type=range]{width:100%;accent-color:var(--lime)}.actions{display:flex;justify-content:space-between;gap:8px;margin-top:17px;padding-top:15px;border-top:1px solid var(--edge)}.primary,.secondary{padding:9px 14px;font-weight:bold}.primary{background:var(--lime);color:#192412;border-color:#a6c965;box-shadow:0 3px #77944d}.primary:hover{background:#daf9a3;transform:translateY(-1px)}aside{align-self:start}aside h2{font-size:17px}.status{display:inline-flex;align-items:center;gap:6px;color:#d4dfcd;font-size:12px}.status:before{content:"";width:7px;height:7px;background:#c8a56b;border-radius:50%}dl{margin:13px 0 0}dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--edge);padding:11px 0;font-size:13px}dt{color:var(--muted)}dd{margin:0;text-align:left;overflow-wrap:anywhere}.mod{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--edge)}.mod strong{display:block}.mod button{flex:none}.mods{max-height:275px;overflow:auto}.error{color:#ffd09c}a{color:var(--lime)}footer{text-align:center;color:var(--muted);padding:0 15px 20px;font-size:12px}@media(max-width:730px){main{padding:12px}.layout{grid-template-columns:1fr;gap:12px;margin-top:12px}.hero{min-height:194px}.intro{padding:20px}.hero:after{background:linear-gradient(270deg,#101f19fa,#14271bc9 45%,#172c1d30)}nav{padding:11px 12px}.card{padding:13px}.choice{padding:9px;gap:7px}.gem{width:20px;height:20px}.brand{font-size:17px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+[hidden]{display:none!important}body{background:radial-gradient(ellipse at 78% 10%,#223125 0,transparent 48%),#111815}header .brand{border:0;background:none;color:inherit;padding:0;cursor:pointer}.dashboard{max-width:780px;margin:auto}.dashboard .hero{min-height:290px;box-shadow:0 16px 60px #0004}.dashboard .intro{max-width:470px}.dashboard .hero:after{background:linear-gradient(270deg,#101e18fa 8%,#12271caf 50%,#12271c15 100%)}.welcome-actions{margin-top:19px;display:flex;gap:10px;flex-wrap:wrap}.welcome-actions .primary{padding:13px 21px}.saved-area{margin-top:24px}.saved-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.saved-heading h2{margin:0}.count{color:var(--lime);font-size:13px}.server-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}.server-card{border:1px solid var(--edge);background:linear-gradient(145deg,#202e25,#17211c);border-radius:14px;padding:15px;animation:enter .23s ease both}.server-header{display:flex;align-items:center;gap:12px}.server-title{margin:0 0 3px;font-size:18px;overflow-wrap:anywhere}.server-gem{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:#33492e;color:var(--lime);font-size:24px;flex:none}.specs{display:flex;flex-wrap:wrap;gap:6px;margin:13px 0}.specs span{border:1px solid #35463a;border-radius:6px;padding:4px 7px;color:#c1d2c3;font-size:12px}.server-actions{display:flex;gap:8px}.server-actions button:first-child{flex:1}.dock{position:fixed;z-index:2;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 24px));display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:7px;background:#1c2820f5;border:1px solid #3c4b3e;border-radius:16px;box-shadow:0 7px 30px #0008;backdrop-filter:blur(10px)}.dock button{min-height:44px}.dock [aria-current=page]{color:var(--lime);border-color:#60844e}.dock .primary{box-shadow:none}.local-actions{margin-bottom:9px}.host-state{overflow-wrap:anywhere}.host-terms{font-size:11px;margin:7px 0 10px}.app-footer{padding-bottom:95px}.loader-hint{margin:7px 0}.empty-state{border:1px dashed #3c4b3e;border-radius:12px;padding:16px;margin:0}@media(max-width:500px){.dashboard .hero{min-height:330px;align-items:end}.dashboard .hero canvas{height:70%;object-position:26% center}.dashboard .hero:after{background:linear-gradient(0deg,#14221ae0 14%,#18291f80 54%,transparent 95%)}.dashboard .intro{width:100%}.welcome-actions .primary{width:100%}}
+</style>
+</head>
+<body>
+<header><nav><button type="button" class="brand" id="brand" dir="ltr"><span class="logo" aria-hidden="true">◈</span>Block Harbor</button><button class="secondary" id="updates">التحديثات</button></nav></header>
+<main>
+<div id="dashboard" class="dashboard"><section class="hero"><canvas id="land" width="560" height="156" aria-hidden="true"></canvas><div class="intro"><h1>ابنِ عالمك الخاص</h1><p>جهّز سيرفر Minecraft لـ Java أو Bedrock.</p><div class="welcome-actions"><button class="primary" id="start">＋ إعداد سيرفر جديد</button></div></div></section><section class="saved-area" id="savedArea"></section></div>
+<div class="layout" id="wizard" hidden><section class="card"><div class="steps" id="steps" aria-label="خطوات الإعداد"></div><div id="screen" class="screen"></div><div class="actions" id="actions"></div></section>
+<aside class="card"><h2>ملخّص السيرفر</h2><span class="status" id="status">مسوّدة</span><dl id="summary"></dl></aside></div>
+</main><div class="dock" role="navigation" aria-label="التنقّل"><button class="secondary" id="home">الرئيسية</button><button class="primary" id="create">＋ إنشاء</button><button class="secondary" id="library">سيرفراتي</button></div><footer class="app-footer">Block Harbor · نموذج لإعداد سيرفرات Minecraft</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const defaults=()=>({name:'',edition:'Java',loader:'Vanilla',version:'',ram:4,players:10,port:25565,mode:'survival',difficulty:'normal',seed:'',mods:[],file:null});
+let config=defaults(), step=0, farthest=0, screen='home', catalog=[], catalogStatus='idle', searchController, modResults=[], modMessage='', serverFiles=[], savedId=null, busyMods=new Set(), modRevision=0;
+const loaders={Java:['Vanilla','Fabric','Forge','NeoForge','Quilt','Paper'],Bedrock:['Bedrock Dedicated Server']};
+const modLoaders=['Fabric','Forge','NeoForge','Quilt'];
+const supportsAddons=()=>modLoaders.includes(config.loader)||config.loader==='Paper';
+const addonLabel=()=>config.loader==='Paper'?'الإضافات':'المودات';
+const stages=['النسخة','الإصدار','المودات','الإعدادات'];
+const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const option=(value,label=value)=>'<option value="'+esc(value)+'">'+esc(label)+'</option>';
+const field=(label,html)=>'<label class="field"><span>'+label+'</span>'+html+'</label>';
+async function json(url,{signal}={}){
+ const controller=new AbortController();
+ const abort=()=>controller.abort();
+ if(signal){
+  if(signal.aborted)abort();
+  else signal.addEventListener('abort',abort,{once:true});
+ }
+ const timer=setTimeout(abort,12000);
+ try{
+  const response=await fetch(url,{signal:controller.signal});
+  if(!response.ok)throw Error(response.status);
+  return await response.json();
+ }finally{
+  clearTimeout(timer);
+  if(signal)signal.removeEventListener('abort',abort);
+ }
+}
+function resetMods(){modRevision++;searchController?.abort();config.mods=[];modResults=[];modMessage='';busyMods=new Set()}
+function valid(index){return index!==1||Boolean(config.version.trim())}
+function renderSummary(){
+ $('status').textContent=savedId?'إعداد محفوظ':'مسوّدة';
+ $('summary').innerHTML=[['الاسم',config.name||'عالمي'],['النسخة',config.edition],['نظام السيرفر',config.loader],['الإصدار',config.version||'—'],['الرام',config.ram+' GB'],['اللاعبون',config.players],[addonLabel(),config.mods.length],['الملف',config.file?.name||'—']].map(([k,v])=>'<div><dt>'+k+'</dt><dd dir="auto">'+esc(v)+'</dd></div>').join('');
+}
+function render(){
+ renderSummary();
+ $('dashboard').hidden=screen==='setup';
+ $('wizard').hidden=screen!=='setup';
+ $('home').toggleAttribute('aria-current',false);
+ $('library').toggleAttribute('aria-current',false);
+ if(screen==='home')$('home').setAttribute('aria-current','page');
+ if(screen==='saved')$('library').setAttribute('aria-current','page');
+ $('dashboard').querySelector('.hero').hidden=screen==='saved';
+ if(screen!=='setup'){renderSaved();return}
+ $('steps').innerHTML=stages.map((name,i)=>'<button data-step="'+i+'" '+(i===step?'class="active" aria-current="step"':'')+(i>farthest?' disabled':'')+'>'+(i+1)+' · '+(i===2?addonLabel():name)+'</button>').join('');
+ $('steps').querySelectorAll('button').forEach(button=>button.onclick=()=>go(Number(button.dataset.step)));
+ $('screen').classList.remove('screen');void $('screen').offsetWidth;$('screen').classList.add('screen');
+ $('actions').innerHTML='<button class="secondary" id="back" '+(step===0?'disabled':'')+'>رجوع</button><button class="primary" id="next">'+(step===3?(canHost(config)?'إنشاء وتشغيل السيرفر':'حفظ إعداد السيرفر'):'متابعة ←')+'</button>';
+ $('back').onclick=()=>go(step-1);
+ $('next').onclick=()=>{if(!valid(step)){$('version')?.reportValidity();return}if(step<3)go(step+1);else save(canHost(config))};
+ [editionPage,versionPage,modsPage,settingsPage][step]();
+}
+function go(target){
+ if(target<0||target>3)return;
+ if(target>1&&!valid(1)){step=1;render();$('version')?.reportValidity();return}
+ step=target;farthest=Math.max(farthest,step);render();
+}
+function editionPage(){
+ $('screen').innerHTML='<h2>أي نسخة تبي؟</h2><p class="muted">اختار النسخة اللي تستخدمها أنت واللاعبين.</p><div class="choices">'+['Java','Bedrock'].map((edition,index)=>'<button class="choice" data-edition="'+edition+'" aria-pressed="'+(config.edition===edition)+'"><i class="gem '+(index?'stone':'')+'" aria-hidden="true"></i><span><b>'+edition+'</b><small>'+(index?'هاتف وكونسول وWindows':'كمبيوتر · مودات وإضافات')+'</small></span></button>').join('')+'</div>'+field('اسم السيرفر','<input id="name" maxlength="50" placeholder="عالمي" value="'+esc(config.name)+'">');
+ $('screen').querySelectorAll('[data-edition]').forEach(button=>button.onclick=()=>{if(config.edition===button.dataset.edition)return;config.edition=button.dataset.edition;config.loader=loaders[config.edition][0];config.version='';config.file=null;serverFiles=[];resetMods();farthest=0;render()});
+ $('name').oninput=e=>{config.name=e.target.value;renderSummary()};
+}
+function versionPage(){
+ const java=config.edition==='Java';
+ $('screen').innerHTML='<h2>الإصدار وملفات السيرفر</h2>'+field('نظام السيرفر','<select id="loader">'+loaders[config.edition].map(x=>option(x,x==='Paper'?'Paper · إضافات Plugins':x)).join('')+'</select>')+
+ (config.loader==='Paper'?'<p class="muted loader-hint">يدعم إضافات Plugins. <a href="https://papermc.io/downloads/paper" target="_blank" rel="noopener">إصدارات Paper الرسمية</a></p>':'')+
+ field('إصدار Minecraft','<input id="version" dir="ltr" value="'+esc(config.version)+'" placeholder="مثال: 1.21.1" maxlength="40" required pattern=".*\\S.*" '+(java?'list="versions"':'')+'>')+
+ (java?'<datalist id="versions"></datalist><div id="catalogStatus" class="muted" aria-live="polite"></div>':'<p class="muted">أدخل رقم الإصدار من حزمة السيرفر. <a href="https://www.minecraft.net/en-us/download/server/bedrock" target="_blank" rel="noopener">صفحة Bedrock الرسمية</a></p>')+
+ field('ملف من جهازك (اختياري)','<input type="file" id="local" accept="'+(java?'.jar':'.zip,.mcworld,.mcpack,.mcaddon')+'">')+
+ '<p id="fileNote" class="muted">'+(config.file?(serverFiles.length?'الملف المختار: ':'أعد اختيار الملف لإرفاقه في الجلسة الحالية: ')+esc(config.file.name):'اختيار الملف يحفظ اسمه مع الإعداد.')+'</p>'+(config.file?'<button class="secondary" id="removeFile">إزالة الملف</button>':'');
+ $('loader').value=config.loader;
+ $('loader').onchange=e=>{config.loader=e.target.value;resetMods();render()};
+ $('version').oninput=e=>{config.version=e.target.value.trim();resetMods();renderSummary()};
+ $('local').onchange=e=>{const file=e.target.files[0];if(!file)return;const allowed=java?/\.jar$/i:/\.(zip|mcworld|mcpack|mcaddon)$/i;if(!allowed.test(file.name)){$('fileNote').textContent='صيغة هذا الملف غير مدعومة.';e.target.value='';return}serverFiles=[file];config.file={name:file.name,size:file.size};render()};
+ if($('removeFile'))$('removeFile').onclick=()=>{config.file=null;serverFiles=[];render()};
+ if(java){showCatalog();if(catalogStatus==='idle')loadCatalog()}
+}
+function showCatalog(){
+ if(!$('versions'))return;
+ $('versions').innerHTML=catalog.map(x=>option(x.id,x.type)).join('');
+ const el=$('catalogStatus');
+ el.textContent=catalogStatus==='ready'?'إصدارات Java من فهرس Mojang.':catalogStatus==='failed'?'تعذّر جلب الفهرس. تقدر تكتب الإصدار يدويًا.':'جاري جلب إصدارات Java…';
+ if(catalogStatus==='failed'){const retry=document.createElement('button');retry.type='button';retry.className='secondary';retry.textContent='إعادة المحاولة';retry.onclick=loadCatalog;el.append(' ',retry)}
+}
+async function loadCatalog(){
+ catalogStatus='loading';showCatalog();
+ try{const result=await json('https://piston-meta.mojang.com/mc/game/version_manifest_v2.json');if(!Array.isArray(result.versions))throw Error("Invalid catalog");if(!Array.isArray(result.versions))throw Error('Invalid catalog');catalog=result.versions;catalogStatus='ready'}catch{catalogStatus='failed'}
+ showCatalog();
+}
+function modsPage(){
+ if(!supportsAddons()||!config.version){
+ $('screen').innerHTML='<h2>المودات</h2><p class="muted">بحث Modrinth متاح لما تختار إصدار Java مع Fabric أو Forge أو NeoForge أو Quilt. اختار Paper إذا تبي إضافات Plugins.</p><button class="secondary" id="changeLoader">تغيير نظام السيرفر</button>';
+ $('changeLoader').onclick=()=>go(1);return;
+ }
+ $('screen').innerHTML='<h2>'+addonLabel()+' من Modrinth</h2><p class="muted" dir="auto">'+esc(config.loader+' · '+config.version)+'</p><form id="modForm" class="choices"><input id="query" aria-label="اسم المشروع" placeholder="ابحث باسم المشروع"><button class="secondary">بحث</button></form><div id="modMessage" class="muted" role="status"></div><div id="mods" class="mods"></div>';
+ $('modForm').onsubmit=e=>{e.preventDefault();searchMods($('query').value.trim())};renderMods();
+}
+function renderMods(){
+ if(!$('mods'))return;
+ $('modMessage').textContent=modMessage;
+ const items=[...config.mods,...modResults.filter(x=>!config.mods.some(m=>m.id===x.id))];
+ $('mods').innerHTML=items.map((m,i)=>'<div class="mod"><div dir="auto"><strong>'+esc(m.title)+'</strong><span class="muted">'+esc(m.version||m.description||'')+'</span></div><button class="secondary" data-mod="'+i+'" '+(busyMods.has(m.id)?'disabled':'')+'>'+(busyMods.has(m.id)?'يتحقق…':config.mods.some(x=>x.id===m.id)?'إزالة':'إضافة')+'</button></div>').join('');
+ $('mods').querySelectorAll('button').forEach(b=>b.onclick=()=>toggleMod(items[Number(b.dataset.mod)]));
+}
+const modApi='https://api.modrinth.com/v2';
+async function searchMods(query){
+ searchController?.abort();const controller=new AbortController();searchController=controller;
+ modResults=[];modMessage='جاري البحث…';renderMods();
+ const facets=[['project_type:'+(config.loader==='Paper'?'plugin':'mod')],['categories:'+config.loader.toLowerCase()],['versions:'+config.version]];
+ const params=new URLSearchParams({query,facets:JSON.stringify(facets),limit:'20'});
+ try{
+  const data=await json(modApi+'/search?'+params,{signal:controller.signal});
+  if(controller.signal.aborted)return;
+  modResults=data.hits.filter(m=>m.server_side!=='unsupported').map(m=>({id:m.project_id,title:m.title,description:m.description}));
+  modMessage=modResults.length?'':'ما حصلت مشاريع متوافقة مع هالبحث.';
+ }catch{if(controller.signal.aborted)return;modMessage='تعذّر الاتصال بـ Modrinth. جرّب البحث مرة ثانية.'}
+ renderMods();
+}
+async function toggleMod(mod){
+ if(config.mods.some(x=>x.id===mod.id)){config.mods=config.mods.filter(x=>x.id!==mod.id);modMessage='';renderMods();renderSummary();return}
+ const revision=modRevision;
+ busyMods.add(mod.id);modMessage='';renderMods();
+ try{
+  const params=new URLSearchParams({loaders:JSON.stringify([config.loader.toLowerCase()]),game_versions:JSON.stringify([config.version])});
+  const versions=await json(modApi+'/project/'+encodeURIComponent(mod.id)+'/version?'+params);
+  if(revision!==modRevision)return;
+  const version=versions.find(v=>v.version_type==='release'&&v.files.length)||versions.find(v=>v.files.length);
+  if(!version)throw Error('no version');
+  const file=version.files.find(f=>f.primary)||version.files[0];
+  config.mods.push({id:mod.id,title:mod.title,version:version.version_number,versionId:version.id,file:{name:file.filename,url:file.url},dependencies:version.dependencies});
+  modMessage='تمت الإضافة إلى إعداد السيرفر.';
+ }catch{if(revision===modRevision)modMessage='تعذّر جلب ملف متوافق لهذا المود.'}
+ finally{if(revision===modRevision){busyMods.delete(mod.id);renderMods();renderSummary()}}
+}
+function settingsPage(){
+ $('screen').innerHTML='<h2>موارد السيرفر والعالم</h2>'+field('الرام المقترح · <b id="ramLabel">'+config.ram+' GB</b>','<input id="ram" type="range" min="1" max="16" value="'+config.ram+'">')+
+ '<div class="fields">'+field('عدد اللاعبين','<input id="players" type="number" min="1" max="200" value="'+config.players+'" required>')+
+ field('وضع اللعب','<select id="mode">'+option('survival','البقاء')+option('creative','الإبداع')+option('adventure','المغامرة')+'</select>')+
+ field('الصعوبة','<select id="difficulty">'+option('peaceful','مسالم')+option('easy','سهل')+option('normal','عادي')+option('hard','صعب')+'</select>')+
+ field('بذرة العالم (اختياري)','<input id="seed" maxlength="80" value="'+esc(config.seed)+'">')+
+ field('منفذ السيرفر','<input id="port" type="number" min="1024" max="65535" value="'+esc(config.port||25565)+'" required>')+'</div><p id="saveNote" class="muted" role="status">'+(canHost(config)?'بالضغط على «إنشاء وتشغيل السيرفر» توافق على <a href="https://www.minecraft.net/eula">اتفاقية Minecraft</a>. قد يأخذ تنزيل الملفات أول مرة بعض الوقت.':'يمكن حفظ الإعداد. التشغيل المحلي يدعم Vanilla وPaper وFabric على Java.')+'</p>';
+ $('mode').value=config.mode;$('difficulty').value=config.difficulty;
+ for(const key of ['ram','players','port','mode','difficulty','seed'])$(key).oninput=e=>{if(['players','port'].includes(key)&&!e.target.validity.valid)return;config[key]=['ram','players','port'].includes(key)?Number(e.target.value):e.target.value;$('ramLabel').textContent=config.ram+' GB';renderSummary()};
+}
+function records(){try{const list=JSON.parse(localStorage.getItem('block-harbor')||'[]');return Array.isArray(list)?list:[]}catch{return []}}
+function save(startNow){
+ if(!$('players').reportValidity()||!$('port').reportValidity())return;
+ try{
+  const id=savedId||String(Date.now())+'-'+Math.random().toString(36).slice(2);
+  const list=records().filter(record=>record.id!==id);
+  localStorage.setItem('block-harbor',JSON.stringify([{id,config},...list]));
+  savedId=id;show('saved');if(startNow)localCommand('start',{id,config});
+ }catch{$('saveNote').textContent='تعذّر الحفظ في هذا المتصفح.'}
+}
+function newServer(){
+ resetMods();config=defaults();serverFiles=[];savedId=null;step=farthest=0;show('setup');
+}
+function show(target){
+ screen=target;render();window.scrollTo(0,0);
+}
+function openServer(item){
+ resetMods();config=JSON.parse(JSON.stringify(item.config));serverFiles=[];savedId=item.id;step=farthest=3;show('setup');
+}
+function exportServer(item){
+ if(window.AndroidApp){window.AndroidApp.exportSettings(JSON.stringify(item.config,null,2));return}
+ const url=URL.createObjectURL(new Blob([JSON.stringify(item.config,null,2)],{type:'application/json'}));
+ const link=document.createElement('a');link.href=url;link.download='block-harbor-server.json';link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function canHost(cfg){return cfg.edition==='Java'&&['Vanilla','Paper','Fabric'].includes(cfg.loader)}
+function localCommand(action,item){
+ if(!window.AndroidApp)return;
+ window.AndroidApp.localServer(action,item.id,JSON.stringify({...item.config,port:item.config.port||25565}));
+}
+function renderSaved(){
+ const list=records();
+ $('savedArea').innerHTML='<div class="saved-heading"><h2>سيرفراتي</h2><span class="count">'+(list.length?list.length+' محفوظ':'')+'</span></div>'+
+ (list.length?'<div class="server-grid">'+list.map((item,i)=>{
+  const cfg=item.config;
+  return '<article class="server-card"><div class="server-header"><span class="server-gem" aria-hidden="true">◈</span><div><h3 class="server-title" dir="auto">'+esc(cfg.name||'عالمي')+'</h3><span class="status">إعداد محفوظ</span></div></div>'+
+  (canHost(cfg)?'<p class="host-state muted" data-state="'+i+'" aria-live="polite"></p>':'')+
+  '<div class="specs"><span dir="ltr">'+esc(cfg.edition)+'</span><span dir="ltr">'+esc(cfg.loader+' '+cfg.version)+'</span><span dir="ltr">'+esc(cfg.ram)+' GB</span><span>'+esc(cfg.players)+' لاعب</span></div>'+
+  (canHost(cfg)?'<div class="server-actions local-actions"><button class="primary" data-start="'+i+'">تشغيل</button><button class="secondary" data-stop="'+i+'">إيقاف</button></div>':'<p class="muted">التشغيل المحلي غير متاح لهذا النوع بعد.</p>')+
+  (canHost(cfg)?'<p class="muted host-terms">زر التشغيل يعني موافقتك على <a href="https://www.minecraft.net/eula">اتفاقية Minecraft</a>.</p>':'')+
+  '<div class="server-actions"><button class="secondary" data-open="'+i+'">فتح الإعداد</button><button class="secondary" data-export="'+i+'" aria-label="تصدير الإعداد بصيغة JSON">JSON</button></div></article>';
+ }).join('')+'</div>':'<p class="muted empty-state">السيرفرات اللي تحفظها بتظهر هني.</p>');
+ $('savedArea').querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openServer(list[Number(b.dataset.open)]));
+ for(const action of ['start','stop']){
+  $('savedArea').querySelectorAll('[data-'+action+']').forEach(button=>button.onclick=()=>localCommand(action,list[Number(button.dataset[action])]));
+ }
+ $('savedArea').querySelectorAll('[data-export]').forEach(b=>b.onclick=()=>exportServer(list[Number(b.dataset.export)]));
+ refreshHosts();
+}
+function refreshHosts(){
+ if(screen==='setup'||!window.AndroidApp||typeof window.AndroidApp.hostStatus!=='function')return;
+ const list=records();
+ $('savedArea').querySelectorAll('[data-state]').forEach(element=>{
+  const index=Number(element.dataset.state),item=list[index];
+  if(!item)return;
+  const status=JSON.parse(window.AndroidApp.hostStatus(item.id));
+  const message=status.address?status.detail+' · '+status.address:status.detail;
+  if(element.textContent!==message)element.textContent=message;
+  element.dir='auto';
+  $('savedArea').querySelector('[data-start="'+index+'"]').disabled=['running','starting','stopping'].includes(status.state);
+  $('savedArea').querySelector('[data-stop="'+index+'"]').disabled=!['starting','running'].includes(status.state);
+ });
+}
+setInterval(refreshHosts,1000);
+$('updates').onclick=()=>window.AndroidApp.openUpdates();
+$('start').onclick=$('create').onclick=newServer;
+$('home').onclick=$('brand').onclick=()=>show('home');
+$('library').onclick=()=>show('saved');
+function landscape(){
+ const canvas=$('land'),ctx=canvas.getContext('2d');
+ if(!ctx)return;
+ const scene=document.createElement('canvas');scene.width=canvas.width;scene.height=canvas.height;
+ const c=scene.getContext('2d');
+ let seed=678;
+ function random(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}
+ function box(x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
+ const sky=c.createLinearGradient(0,0,0,156);sky.addColorStop(0,'#557b66');sky.addColorStop(1,'#c8c088');box(0,0,560,156,sky);
+ box(74,14,30,30,'#ebce88');box(68,20,42,18,'#ebce88');
+ for(let i=0;i<18;i++){const x=random()*560,y=7+random()*49;box(x,y,14+random()*26,3,'#d8dfb332')}
+ for(let layer=0;layer<4;layer++){
+  const colors=['#66816a','#4a6b50','#375c42','#294b34'];
+  for(let x=0;x<560;x+=5){const y=61+layer*20+Math.floor((Math.sin(x/(24+layer*11)+layer)*12+Math.sin(x/13+layer)*5)/5)*5;box(x,y,5,156-y,colors[layer]);}
+ }
+ for(let i=0;i<52;i++){
+  const x=Math.floor(random()*107)*5,y=84+Math.floor(random()*13)*5,h=5+Math.floor(random()*4)*5;
+  box(x,y,4,h,'#344733');box(x-5,y-6,14,8,'#426748');box(x-2,y-11,9,8,'#527753');
+ }
+ const dirt=['#554531','#655337','#725c38'],grass=['#9ab763','#78954f','#88a35a'];
+ function tile(x,y,w,h){
+  box(x,y,w,h,'#645033');box(x,y,w,6,'#829e51');
+  for(let i=0;i<Math.floor(w*h/34);i++){const xx=x+Math.floor(random()*(w-4)), yy=y+Math.floor(random()*(h-4));box(xx,yy,4,4,(yy<y+6?grass:dirt)[i%3])}
+ }
+ tile(0,127,142,29);tile(0,115,105,13);tile(0,104,61,12);tile(146,145,110,11);
+ box(10,81,7,24,'#62472d');box(0,68,33,16,'#53713f');box(5,61,22,12,'#66884c');box(28,77,10,9,'#405f3a');
+ box(78,105,14,10,'#674b34');box(78,106,14,3,'#a17d51');box(84,109,2,3,'#edc37b');
+ for(let i=0;i<20;i++){const x=random()*130,y=128+random()*26;box(x,y,3,2,'#997344')}
+ const sparks=Array.from({length:15},()=>[random()*245,59+random()*85,random()*6]);
+ function draw(ms){ctx.drawImage(scene,0,0);for(const [x,y,p] of sparks){ctx.globalAlpha=.23+.38*(.5+.5*Math.sin(ms/650+p));ctx.fillStyle='#e5e785';ctx.fillRect(Math.round(x+Math.sin(ms/1300+p)*6),Math.round(y+Math.cos(ms/1150+p)*5),2,2)}ctx.globalAlpha=1;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(draw)}
+ draw(0);
+}
+landscape();render();
+</script>
+</body>
+</html>
