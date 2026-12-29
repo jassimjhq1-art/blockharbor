@@ -1,0 +1,10 @@
+*.apk
+*.idsig
+*.p12
+*.jks
+*.keystore
+*.env
+*.log
+password.txt
+native/
+build/
